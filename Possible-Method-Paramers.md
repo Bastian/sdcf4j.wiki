@@ -25,7 +25,7 @@ Depending on your library there may be different possible parameters. Some of th
 * **`Object[]`:** An array with all objects. It tries to convert parameters to an `Integer`, `User` or `TextChannel`. It's a String if it's non of these three.
 
 
-## Supported by Javacord
+## Supported by Discord4J
 * **`IDiscordClient`:** The client instance.
 * **`IMessage`:** The message of the command.
 * **`IUser`:** The user who executed the command.
