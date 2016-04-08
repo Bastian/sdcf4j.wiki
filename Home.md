@@ -43,4 +43,4 @@ The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/sdcf4j
 
 ## Getting started
 
-_comming soon_
+**[Getting Started](https://github.com/BtoBastian/sdcf4j/wiki/Getting-Started)**
