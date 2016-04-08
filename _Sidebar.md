@@ -1,6 +1,7 @@
 ## Tutorial
 1. [Home](https://github.com/BtoBastian/sdcf4j/wiki)
 2. [Getting Started](https://github.com/BtoBastian/sdcf4j/wiki/Getting-Started)
+3. [Possible Method Parameters](https://github.com/BtoBastian/sdcf4j/wiki/Possible-Method-Paramers)
 
 ## Useful links
 * [Jenkins](http://ci.ketrwu.de/job/sdcf4j/lastSuccessfulBuild/)
