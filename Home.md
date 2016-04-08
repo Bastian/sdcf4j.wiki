@@ -4,7 +4,7 @@ Sdcf4j is a **s**imple **D**iscord **c**ommand **f**ramework **for** **J**ava, s
 
 A ping command is as easy as this:
 ```java
-@Command(aliases = "ping", description = "Pong!")
+@Command(aliases = "!ping", description = "Pong!")
 public String onPingCommand() {
     return "Pong!";
 }
