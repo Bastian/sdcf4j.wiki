@@ -11,7 +11,7 @@ Depending on your library there may be different possible parameters. Some of th
 * **`MessageReceiver`:** The message receiver which is a channel or user.
 * **`Channel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
 * **`Server`:** The server of the command. If the command is executed in a private chat it's `null`.
-* **`Object[]`:** An array with all objects. It tries to convert parameters to an `Integer`, `User` or `Channel`. It's a String if it's non of these three.
+* **`Object[]`:** An array with all parameters as an object. It tries to convert parameters to an `Integer`, `User` or `Channel`. It's a String if it's non of these three.
 
 ## Supported by JDA
 * **`JDA`:** The JDA instance.
@@ -22,7 +22,7 @@ Depending on your library there may be different possible parameters. Some of th
 * **`TextChannel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
 * **`PrivateChannel`:** The private channel of the command. If the command is not executed in a private chat it's `null`.
 * **`Guild`:** The guild of the command. If the command is executed in a private chat it's `null`.
-* **`Object[]`:** An array with all objects. It tries to convert parameters to an `Integer`, `User` or `TextChannel`. It's a String if it's non of these three.
+* **`Object[]`:** An array with all parameters as an object. It tries to convert parameters to an `Integer`, `User` or `TextChannel`. It's a String if it's non of these three.
 
 
 ## Supported by Discord4J
@@ -31,4 +31,4 @@ Depending on your library there may be different possible parameters. Some of th
 * **`IUser`:** The user who executed the command.
 * **`IChannel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
 * **`IGuild`:** The guild of the command. If the command is executed in a private chat it's `null`.
-* **`Object[]`:** An array with all objects. It tries to convert parameters to an `Integer`, `IUser` or `IChannel`. It's a String if it's non of these three.
+* **`Object[]`:** An array with all parameters as an object. It tries to convert parameters to an `Integer`, `IUser` or `IChannel`. It's a String if it's non of these three.
