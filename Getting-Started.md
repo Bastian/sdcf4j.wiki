@@ -38,7 +38,7 @@ public class InfoCommand implements CommandExecutor {
 }
 ```
 
-The `aliases` array contains all commands you can use. In our example it's **`!info`** and as a shortcut **`!i`**. The description and usage is required for help commands. I will come to this later. The args-parameter is a String array which contains all arguments of the command. For **`!info abc def 123`** the array would be `["abc", "def", "123"]`. The returned String is what the bot will "say". You can use `void`, `int`, etc., too if you don't want an output, a number as output, ...
+The `aliases` array contains all commands you can use. In our example it's **`!info`** and as a shortcut **`!i`**. The description and usage is required for [help commands](https://github.com/BtoBastian/sdcf4j/wiki/Creating-a-help-command). I will come to this later. The args-parameter is a String array which contains all arguments of the command. For **`!info abc def 123`** the array would be `["abc", "def", "123"]`. The returned String is what the bot will "say". You can use `void`, `int`, etc., too if you don't want an output, a number as output, ...
 
 The implementation is pretty easy now:
 
