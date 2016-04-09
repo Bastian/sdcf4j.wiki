@@ -8,7 +8,7 @@ The `@Command` annotation supports the following parameters:
 * **`requiredPermissions`:** The required permissions for the command. A tutorial about the permissions system is comming soon™.
 
 # For help command
-These parameters do not have any function itself but can be used to build your own custom help command.
+These parameters do not have any function itself but can be used to build your own [custom help command](https://github.com/BtoBastian/sdcf4j/wiki/Creating-a-help-command).
 
 * **`String description`:** The description of the command (default: `"none"`).
 * **`String usage`:** The usage of the command (e.g. `"!info [author|time]"`; default: `""`).
