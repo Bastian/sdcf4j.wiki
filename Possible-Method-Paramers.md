@@ -18,7 +18,7 @@ Depending on your library there may be different possible parameters. Some of th
 * **`Message`:** The message of the command.
 * **`MessageReceivedEvent`:** The event of the received message.
 * **`User`:** The user who executed the command.
-* **`MessageChannel`:** The message channel of the command. If the command is executed in a private chat it's `null`.
+* **`MessageChannel`:** The message channel of the command.
 * **`TextChannel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
 * **`PrivateChannel`:** The private channel of the command. If the command is not executed in a private chat it's `null`.
 * **`Guild`:** The guild of the command. If the command is executed in a private chat it's `null`.
