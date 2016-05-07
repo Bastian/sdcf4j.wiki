@@ -36,10 +36,10 @@ Sdcf4j uses Maven to manage it's dependencies.
 
 You always need the core module. Depending on your used library you either have to use **`sdcf4j-javacord`**, **`sdcf4j-jda`** or **`sdcf4j-discord4j`**. Take a look at the [README.md](https://github.com/BtoBastian/sdcf4j/blob/master/README.md) file to find out what's the latest version.
 
-> Note: If you don't like Maven you can use Gradle, too, or download the .jar files yourself at [Jenkins](http://ci.ketrwu.de/job/sdcf4j/lastSuccessfulBuild/).
+> Note: If you don't like Maven you can use Gradle, too, or download the .jar files yourself at [Jenkins](http://ci.ketrwu.de/job/sdcf4j/branch/master/lastSuccessfulBuild/).
 
 ## JavaDocs
-The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/de.btobastian.sdcf4j$sdcf4j-core/javadoc/)
+The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/branch/master/de.btobastian.sdcf4j$sdcf4j-core/javadoc/)
 
 ## Getting started
 
