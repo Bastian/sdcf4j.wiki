@@ -28,13 +28,13 @@ Sdcf4j uses Maven to manage it's dependencies.
 <!-- The module for your prefered lib-->
 <dependency>
   <groupId>de.btobastian.sdcf4j</groupId>
-  <!-- Possible artifact ids: sdcf4j-javacord, sdcf4j-jda, sdcf4j-discord4j -->
+  <!-- Possible artifact ids: sdcf4j-javacord, sdcf4j-jda, sdcf4j-jda3, sdcf4j-discord4j -->
   <artifactId>sdcf4j-javacord</artifactId>
   <version>LATEST</version>
 </dependency>
 ```
 
-You always need the core module. Depending on your used library you either have to use **`sdcf4j-javacord`**, **`sdcf4j-jda`** or **`sdcf4j-discord4j`**. Take a look at the [README.md](https://github.com/BtoBastian/sdcf4j/blob/master/README.md) file to find out what's the latest version.
+You always need the core module. Depending on your used library you either have to use **`sdcf4j-javacord`**, **`sdcf4j-jda`**, **`sdcf4j-jda3`** or **`sdcf4j-discord4j`**. Take a look at the [README.md](https://github.com/BtoBastian/sdcf4j/blob/master/README.md) file to find out what's the latest version.
 
 > Note: If you don't like Maven you can use Gradle, too, or download the .jar files yourself at [Jenkins](http://ci.ketrwu.de/job/sdcf4j/branch/master/lastSuccessfulBuild/).
 
