@@ -98,6 +98,13 @@ CommandHandler handler = new JDAHandler(jda);
 handler.registerCommand(new InfoCommand());
 ```
 
+### JDA3
+```java
+JDA jda; // Your JDA instance. Of course it should be initialized!
+CommandHandler handler = new JDA3Handler(jda);
+handler.registerCommand(new InfoCommand());
+```
+
 ### Discord4J
 ```java
 IClient client; // Your client instance. Of course it should be initialized!
