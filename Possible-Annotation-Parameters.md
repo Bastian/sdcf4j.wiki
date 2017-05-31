@@ -1,7 +1,7 @@
 The `@Command` annotation supports the following parameters:
 
 * **`String[] aliases`:** An array with all commands which trigger the method (e.g. `"!info"`, `"!i"`, ...). Can't be empty!
-* **`boolean requiresMention`:** Whether the command requires a mention (e.g. `@botname info`; default: `true`).
+* **`boolean requiresMention`:** Whether the command requires a mention (e.g. `@botname info`; default: `false`).
 * **`boolean privateMessages`:** Whether the command should be allowed in private chat or not (default: `true`).
 * **`boolean channelMessages`:** Whether the command should be allowed in channels or not (default: `true`).
 * **`boolean async`:** Whether the command should be executed in a new thread or in the listener thread of the library (default: `false`).
