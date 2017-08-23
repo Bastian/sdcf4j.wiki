@@ -7,7 +7,7 @@
 
 ## Useful links
 * [Jenkins](http://ci.ketrwu.de/job/sdcf4j/branch/master/lastSuccessfulBuild/)
-* [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/branch/master/de.btobastian.sdcf4j$sdcf4j-core/javadoc/)
+* [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/job/master/javadoc/)
 * [Javacord](https://github.com/BtoBastian/Javacord)
 * [JDA](https://github.com/DV8FromTheWorld/JDA)
 * [Discord4J](https://github.com/austinv11/Discord4J)
