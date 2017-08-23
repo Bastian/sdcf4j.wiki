@@ -39,7 +39,7 @@ You always need the core module. Depending on your used library you either have 
 > Note: If you don't like Maven you can use Gradle, too, or download the .jar files yourself at [Jenkins](http://ci.ketrwu.de/job/sdcf4j/branch/master/lastSuccessfulBuild/).
 
 ## JavaDocs
-The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/branch/master/de.btobastian.sdcf4j$sdcf4j-core/javadoc/)
+The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/sdcf4j/job/master/javadoc/)
 
 ## Getting started
 
