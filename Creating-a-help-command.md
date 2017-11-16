@@ -61,3 +61,5 @@ public class HelpCommand implements CommandExecutor {
 
 In Discord it would look like this:
 ![example](https://i.imgur.com/hUxmKMf.png)
+
+You can use the same system to create more fancy help pages with embeds etc. of course.
