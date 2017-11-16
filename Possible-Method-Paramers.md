@@ -5,12 +5,17 @@ Depending on your library there may be different possible parameters. Some of th
 * **`String[]`:** An array with all String parameters (e.g. for `!info author bla` it's `["author", "bla"]`.
 
 ## Supported by Javacord
-* **`DiscordAPI`:** The api instance.
+* **`DiscordApi`:** The api instance.
 * **`Message`:** The message of the command.
 * **`User`:** The user who executed the command.
-* **`MessageReceiver`:** The message receiver which is a channel or user.
-* **`Channel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
+* **`Channel`:** The channel of the command.
+* **`TextChannel`:** The text channel of the command.
+* **`ServerTextChannel`:** The server text channel of the command. If the command is executed in a private chat it's `null`.
+* **`GroupChannel`:** The group channel of the command. If the command is not executed in a group channel it's `null`.
+* **`PrivateChannel`:** The server text channel of the command. If the command is not executed in a private channel it's `null`.
+* **`ServerChannel`:** The server channel of the command. If the command is executed in a private chat it's `null`.
 * **`Server`:** The server of the command. If the command is executed in a private chat it's `null`.
+* **`MessageAuthor`:** The author of the message. The author is always a user.
 * **`Object[]`:** An array with all parameters as an object. It tries to convert parameters to an `Integer`, `User` or `Channel`. It's a String if it's non of these three.
 
 ## Supported by JDA
@@ -18,10 +23,12 @@ Depending on your library there may be different possible parameters. Some of th
 * **`Message`:** The message of the command.
 * **`MessageReceivedEvent`:** The event of the received message.
 * **`User`:** The user who executed the command.
+* **`Member`:** The member who executed the command. If the command is executed in a private chat it's `null`.
 * **`MessageChannel`:** The message channel of the command.
 * **`TextChannel`:** The text channel of the command. If the command is executed in a private chat it's `null`.
 * **`PrivateChannel`:** The private channel of the command. If the command is not executed in a private chat it's `null`.
 * **`Guild`:** The guild of the command. If the command is executed in a private chat it's `null`.
+* **`Group`:** The group channel of the command. If the command is not executed in a group channel it's `null`.
 * **`Object[]`:** An array with all parameters as an object. It tries to convert parameters to an `Integer`, `User` or `TextChannel`. It's a String if it's non of these three.
 
 
