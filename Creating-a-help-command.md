@@ -60,4 +60,4 @@ public class HelpCommand implements CommandExecutor {
 ```
 
 In Discord it would look like this:
-![example](http://screenshots.bastian-oppermann.de/09.04.2016-15-12-38.png)
+![example](https://i.imgur.com/hUxmKMf.png)
