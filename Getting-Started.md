@@ -91,13 +91,6 @@ CommandHandler handler = new JavacordHandler(api);
 handler.registerCommand(new InfoCommand());
 ```
 
-### JDA
-```java
-JDA jda; // Your JDA instance. Of course it should be initialized!
-CommandHandler handler = new JDAHandler(jda);
-handler.registerCommand(new InfoCommand());
-```
-
 ### JDA3
 ```java
 JDA jda; // Your JDA instance. Of course it should be initialized!
