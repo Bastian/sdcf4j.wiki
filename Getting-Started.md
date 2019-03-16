@@ -86,7 +86,7 @@ Depending on your library the registration looks a little bit different. I assum
 
 ### Javacord
 ```java
-DiscordAPI api; // Your api instance. Of course it should be initialized!
+DiscordApi api; // Your api instance. Of course it should be initialized!
 CommandHandler handler = new JavacordHandler(api);
 handler.registerCommand(new InfoCommand());
 ```
