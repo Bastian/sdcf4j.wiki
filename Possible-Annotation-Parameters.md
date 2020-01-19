@@ -5,7 +5,7 @@ The `@Command` annotation supports the following parameters:
 * **`boolean privateMessages`:** Whether the command should be allowed in private chat or not (default: `true`).
 * **`boolean channelMessages`:** Whether the command should be allowed in channels or not (default: `true`).
 * **`boolean async`:** Whether the command should be executed in a new thread or in the listener thread of the library (default: `false`).
-* **`requiredPermissions`:** The required permissions for the command. A tutorial about the permissions system is comming soon™.
+* **`requiredPermissions`:** The required permissions for the command. A tutorial about the permissions system is ~coming soon™~ maybe coming.
 
 # For help command
 These parameters do not have any function itself but can be used to build your own [custom help command](https://github.com/BtoBastian/sdcf4j/wiki/Creating-a-help-command).
