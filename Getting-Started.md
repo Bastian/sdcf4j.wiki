@@ -56,7 +56,7 @@ public class InfoCommand implements CommandExecutor {
     @Command(aliases = "!info", description = "Shows some information about the bot.", usage = "!info [author|time]")
     public String onInfoCommand(String[] args) {
         if (args.length > 1) { // more than 1 argument
-            return "To many arguments!";
+            return "Too many arguments!";
         }
         if (args.length == 0) { // !info
             return "- **Author:** <YourName>\n" +
